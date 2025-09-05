@@ -1,4 +1,4 @@
-# 🌟 Designing with empathy, building with purpose — where UX meets Front-End
+# 🌟 Designing with empathy, building with purpose. Where UX meets Front-End
 
 ## 👋 Hi there, I’m Cecilia Gonzalez
 
