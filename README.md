@@ -53,7 +53,8 @@ I’m passionate about **listening, researching, and designing** experiences tha
 
 
 
-**🚀 Crafting digital experiences that don’t just work; they connect, inspire, and make a difference. 💻💛**
+#
+##**🚀 Crafting digital experiences that don’t just work; they connect, inspire, and make a difference. 💻💛**
 
 
 <!--
