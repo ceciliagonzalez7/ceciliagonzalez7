@@ -1,6 +1,7 @@
 # 🌟 Designing with empathy, building with purpose. Where UX meets Front-End
 
-## 👋 Hi there, I’m Cecilia Gonzalez
+
+## 👋 Hello world, I’m Cecilia Gonzalez, designing from Buenos Aires with love 🇦🇷
 
 I’m a **UX/UI Designer** and **Front-End Developer** driven by one goal:  
 **turning ideas into accessible, functional, and truly human digital experiences.**
