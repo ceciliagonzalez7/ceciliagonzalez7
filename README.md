@@ -48,7 +48,13 @@ I’m passionate about **listening, researching, and designing** experiences tha
 
 ### 📫 Let’s Connect  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Cecilia%20Gonzalez-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/cecilia-gonzalez-cog/)  
+
 📧 [gonzcecilia.o@gmail.com](mailto:gonzcecilia.o@gmail.com)
+
+
+
+**🚀 Crafting digital experiences that don’t just work; they connect, inspire, and make a difference. 💻💛**
+
 
 <!--
 **ceciliagonzalez7/ceciliagonzalez7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
